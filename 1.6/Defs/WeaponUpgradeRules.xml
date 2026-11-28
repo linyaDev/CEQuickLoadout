@@ -14,6 +14,23 @@
     <CEQuickLoadout.WeaponUpgradeRuleDef>
         <defName>CEQL_WeaponUpgradeRules</defName>
         <rules>
+            <!-- Core_SK on the HSK development branch (25.11.2026) renamed TFJ_Tool_* to Tool_*; the old names stay for older packs -->
+            <li>
+                <weapon>Tool_Mining_Pickaxe</weapon>
+                <stat>MiningSpeed</stat>
+            </li>
+            <li>
+                <weapon>Tool_Building_Hammer</weapon>
+                <stat>ConstructionSpeed</stat>
+            </li>
+            <li>
+                <weapon>Tool_Woodcutting_Handaxe</weapon>
+                <stat>TreeFellingSpeed</stat>
+            </li>
+            <li>
+                <weapon>Tool_Sickle</weapon>
+                <stat>PlantWorkSpeed</stat>
+            </li>
             <li>
                 <weapon>TFJ_Tool_Mining_Pickaxe</weapon>
                 <stat>MiningSpeed</stat>
